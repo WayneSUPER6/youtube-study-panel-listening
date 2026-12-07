@@ -21,7 +21,7 @@
   "web_accessible_resources": [
     {
       "resources": [
-        "dict/*"
+        "zh-gloss.json"
       ],
       "matches": [
         "*://*.youtube.com/*"

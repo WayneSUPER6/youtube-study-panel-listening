@@ -18,9 +18,7 @@
 !/.test/phrase-edge-cases.cjs
 !/.test/reliability.cjs
 !/.test/study-tools-smoke.js
-!/dict/
-/dict/*
-!/dict/zh-gloss.json
+!/zh-gloss.json
 !/licenses/
 /licenses/*
 !/licenses/ECDICT-LICENSE.txt

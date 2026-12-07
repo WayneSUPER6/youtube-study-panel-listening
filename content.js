@@ -31,7 +31,7 @@
   const AI_GLOSS_CACHE_MAX = 2000;
   const AI_DETAIL_CACHE_MAX = 1000;
   const LOCAL_DICT_STORAGE_KEY = 'youtubeStudyLocalDict';
-  const LOCAL_DICT_BUNDLED_PATH = 'dict/zh-gloss.json';
+  const LOCAL_DICT_BUNDLED_PATH = 'zh-gloss.json';
   const AI_PROVIDERS = {
     zhipu: { label: '智谱 GLM（glm-4-flash 免费）', baseUrl: 'https://open.bigmodel.cn/api/paas/v4', model: 'glm-4-flash', keyHint: 'open.bigmodel.cn 获取' },
     deepseek: { label: 'DeepSeek', baseUrl: 'https://api.deepseek.com/v1', model: 'deepseek-chat', keyHint: 'platform.deepseek.com 获取' },
