@@ -1,6 +1,6 @@
 'use strict';
 
-// Builds dict/zh-gloss.json from ECDICT (MIT, https://github.com/skywind3000/ECDICT).
+// Builds zh-gloss.json from ECDICT (MIT, https://github.com/skywind3000/ECDICT).
 // Usage: node scripts/build-local-dict.cjs [path-to-ecdict.csv] [max-words]
 // Output: { "__meta__": {...}, "word": ["phonetic", "translation"], ... }
 
@@ -9,7 +9,7 @@ const path = require('node:path');
 
 const csvPath = process.argv[2] || path.join(__dirname, '..', 'ecdict.csv');
 const maxWords = Number(process.argv[3]) || 30000;
-const outputPath = path.join(__dirname, '..', 'dict', 'zh-gloss.json');
+const outputPath = path.join(__dirname, '..', 'zh-gloss.json');
 
 function parseCsvLine(line) {
   const fields = [];
