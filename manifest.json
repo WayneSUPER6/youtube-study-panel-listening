@@ -1,0 +1,56 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Study Panel · 英语精听",
+  "version": "1.0.10",
+  "version_name": "1.0.10 本地学习版",
+  "description": "YouTube 英语精听、逐句字幕校正、科技词组查询与生词复习。",
+  "minimum_chrome_version": "111",
+  "permissions": [
+    "storage",
+    "unlimitedStorage"
+  ],
+  "host_permissions": [
+    "*://*.youtube.com/*",
+    "https://api.dictionaryapi.dev/*",
+    "https://open.bigmodel.cn/*",
+    "https://api.deepseek.com/*",
+    "https://api.moonshot.cn/*",
+    "https://api.openai.com/*",
+    "https://dashscope.aliyuncs.com/*"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "dict/*"
+      ],
+      "matches": [
+        "*://*.youtube.com/*"
+      ]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.youtube.com/*"
+      ],
+      "js": [
+        "page-bridge.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "*://*.youtube.com/*"
+      ],
+      "js": [
+        "study-core.js",
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_end"
+    }
+  ]
+}
